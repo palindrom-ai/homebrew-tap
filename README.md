@@ -1,3 +1,6 @@
+> [!WARNING]
+> **PUBLIC REPOSITORY - PLEASE CHANGE IT TO PRIVATE**
+
 # Palindrom-ai Tap
 
 ## How do I install these formulae?
